@@ -6,10 +6,7 @@
   進階 Apple 裝置研究與管理工具箱<br>
  📄 Ramdisk is for security testing purposes only and must be used with permission<br>
   Ramdisk 僅供安全測試之用，使用前必須獲得許可
-<br>
-  🎉Thanks to unlocktools for providing ramdisk 
- <br>
-🎉感謝 unlocktools 提供 ramdisk
+
 <br>
  Ramdisk device range ( A7-A13 )
  <br>
