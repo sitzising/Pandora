@@ -10,7 +10,10 @@
   🎉Thanks to unlocktools for providing ramdisk 
  <br>
 🎉感謝 unlocktools 提供 ramdisk
-
+<br>
+ Ramdisk device range ( A7-A13 )
+ <br>
+ Ramdisk裝置範圍 ( A7-A13 )
 </p>
 
 <p align="center">
