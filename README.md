@@ -4,6 +4,8 @@
   **Advanced Apple Device Research & Management Toolkit**
   <br/>
   進階 Apple 裝置研究與管理工具箱
+  Ramdisk is for security testing purposes only and must be used with permission
+Thanks to unlocktools for providing ramdisk
 </p>
 
 <p align="center">
