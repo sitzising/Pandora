@@ -18,7 +18,7 @@ jobs:
         run: |
           mkdir -p assets
           gh release download usbliter8 \
-            --repo aaronwaslost/A12-A13-All-Ramdisks-Usbliter8 \
+            --repo bunnyciaa/BUNNY-RAMDISK \
             --dir assets
 
       - name: List downloaded assets
@@ -34,4 +34,4 @@ jobs:
             assets/* \
             --repo "${GITHUB_REPOSITORY}" \
             --title "USBLiter8 Ramdisks Mirror" \
-            --notes "Original source: https://github.com/aaronwaslost/A12-A13-All-Ramdisks-Usbliter8/releases/tag/usbliter8"
+            --notes "Original source: https://github.com/bunnyciaa/BUNNY-RAMDISK/releases/tag/v2.0-ramdisks"
