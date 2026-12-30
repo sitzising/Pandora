@@ -1,4 +1,4 @@
-# VersatileTools
+# PandoraTools
 
 <p align="center">
   **Advanced Apple Device Research & Management Toolkit**
@@ -34,11 +34,11 @@
 
 ## 專案介紹
 
-**VersatileTools** 是一款面向 Apple 裝置開發者、技術人員、安全研究人員及進階使用者的綜合工具箱。
+**PandoraTools** 是一款面向 Apple 裝置開發者、技術人員、安全研究人員及進階使用者的綜合工具箱。
 
 專案整合韌體管理、iOS 降級研究、越獄工具、安全性分析、啟用狀態診斷、系統救援及裝置檢測等功能，提供模組化且可擴充的操作環境。
 
-VersatileTools 致力於簡化複雜的 Apple 裝置維護流程，並提供統一的工具整合與研究平台。
+PandoraTools 致力於簡化複雜的 Apple 裝置維護流程，並提供統一的工具整合與研究平台。
 
 ## 平台支援
 
@@ -134,7 +134,7 @@ VersatileTools 致力於簡化複雜的 Apple 裝置維護流程，並提供統�
 
 ## 專案架構
 
-VersatileTools 採用模組化架構，讓各個功能元件可以獨立開發、維護及擴充。
+PandoraTools 採用模組化架構，讓各個功能元件可以獨立開發、維護及擴充。
 
 ### 設計原則
 
@@ -169,13 +169,13 @@ VersatileTools 採用模組化架構，讓各個功能元件可以獨立開發�
 
 ## 第三方工具整合
 
-VersatileTools 可整合或呼叫其他成熟的開源專案及技術工具。
+PandoraTools 可整合或呼叫其他成熟的開源專案及技術工具。
 
 所有第三方整合均須遵守其各自的授權條款、使用規範與相容性要求。第三方專案的著作權及所有權仍歸原權利人所有。
 
 ## 安全性與負責任使用
 
-VersatileTools 用於合法的裝置管理、授權安全性研究、軟體開發及技術教育。
+PandoraTools 用於合法的裝置管理、授權安全性研究、軟體開發及技術教育。
 
 使用者必須：
 
@@ -189,7 +189,7 @@ VersatileTools 用於合法的裝置管理、授權安全性研究、軟體開�
 
 ## 免責聲明
 
-VersatileTools 是獨立的第三方專案，與 Apple Inc. 並無隸屬、授權或官方合作關係。
+PandoraTools 是獨立的第三方專案，與 Apple Inc. 並無隸屬、授權或官方合作關係。
 
 Apple、iPhone、iPad、iOS 及相關商標均屬於其各自權利人。
 
@@ -207,7 +207,7 @@ Apple、iPhone、iPad、iOS 及相關商標均屬於其各自權利人。
 
 ## Introduction
 
-**VersatileTools** is a comprehensive Apple device research and management toolkit designed for developers, technicians, security researchers, and advanced iOS enthusiasts.
+**PandoraTools** is a comprehensive Apple device research and management toolkit designed for developers, technicians, security researchers, and advanced iOS enthusiasts.
 
 It brings together firmware management, iOS downgrade research, jailbreak utilities, activation diagnostics, vulnerability analysis, system recovery, and advanced device diagnostics in a unified and modular environment.
 
@@ -307,7 +307,7 @@ Actual compatibility depends on hardware generation, processor architecture, iOS
 
 ## Architecture
 
-VersatileTools follows a modular architecture designed to support independent functional components.
+PandoraTools follows a modular architecture designed to support independent functional components.
 
 ### Design Principles
 
@@ -342,13 +342,13 @@ VersatileTools follows a modular architecture designed to support independent fu
 
 ## Third-Party Integrations
 
-VersatileTools may integrate or interact with established open-source projects and technical utilities.
+PandoraTools may integrate or interact with established open-source projects and technical utilities.
 
 All third-party integrations are subject to their respective licenses, terms, and compatibility requirements. Third-party projects retain their original copyrights and ownership.
 
 ## Security & Responsible Use
 
-VersatileTools is intended for legitimate device management, authorized security research, software development, and technical education.
+PandoraTools is intended for legitimate device management, authorized security research, software development, and technical education.
 
 Users must:
 
@@ -362,7 +362,7 @@ This project does not endorse unauthorized access, device theft, fraudulent acti
 
 ## Disclaimer
 
-VersatileTools is an independent third-party project and is not affiliated with, endorsed by, or sponsored by Apple Inc.
+PandoraTools is an independent third-party project and is not affiliated with, endorsed by, or sponsored by Apple Inc.
 
 Apple, iPhone, iPad, iOS, and related trademarks belong to their respective owners.
 
@@ -377,7 +377,7 @@ See the `LICENSE` file in the repository root for the applicable licensing terms
 ---
 
 <p align="center">
-  **VersatileTools**
+  **PandoraTools**
   <br/>
   Explore. Analyze. Restore. Customize.
   <br/>
